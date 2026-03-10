@@ -1,0 +1,30 @@
+{
+  "name": "portfind-cli",
+  "version": "1.0.0",
+  "description": "Find what's using a port, kill it, or find an open port",
+  "main": "bin/portfind.js",
+  "bin": {
+    "portfind": "./bin/portfind.js"
+  },
+  "keywords": [
+    "port",
+    "find",
+    "kill",
+    "process",
+    "cli",
+    "network"
+  ],
+  "author": "Tate Lyman",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/TateLyman/portfind-cli.git"
+  },
+  "files": [
+    "bin/"
+  ],
+  "homepage": "https://github.com/TateLyman/portfind-cli"
+}
